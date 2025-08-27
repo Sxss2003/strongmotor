@@ -80,9 +80,11 @@
             display: flex;
             flex-direction: column;
             align-items: center;
+            max-width: 600px;
+            margin: 0 auto;
         }
         .contact-form input, .contact-form textarea {
-            width: 300px;
+            width: 100%;
             padding: 10px;
             margin: 10px 0;
             border: 1px solid #ccc;
@@ -136,12 +138,14 @@
     </section>
 
     <section id="contacto">
-        <h2>Contáctanos</h2>
+        <h2>Contáctanos para más información</h2>
+        <p>Si no encuentras lo que buscas o necesitas más detalles, completa el siguiente formulario y nos pondremos en contacto contigo para ofrecerte la mejor opción.</p>
         <div class="contact-form">
             <input type="text" placeholder="Tu nombre" required>
-            <input type="email" placeholder="Tu correo" required>
-            <textarea placeholder="Escribe tu mensaje" required></textarea>
-            <button type="submit">Enviar</button>
+            <input type="tel" placeholder="Número de celular" required>
+            <input type="text" placeholder="Ciudad" required>
+            <textarea placeholder="Describe el repuesto que necesitas" required></textarea>
+            <button type="submit">Enviar consulta</button>
         </div>
     </section>
 
@@ -152,4 +156,3 @@
 
 </body>
 </html>
-
